@@ -1,7 +1,7 @@
 | Technology  | Description |
 | ----------- | ----------- |
-| Backend | Title       |
-| Frontend | Text        |
-| Queues | Text |
-| Containerization | Text |
-| Container Orchetstration |  |
+| Backend | Goalang |
+| Frontend | Vue.js/ Recat.js (TBD) |
+| Queues | Kafka |
+| Containerization | Docker |
+| Container Orchetstration | Kunernetes |
