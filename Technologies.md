@@ -1,6 +1,6 @@
 | Technology  | Description |
 | ----------- | ----------- |
-| Backend | Goalang |
+| Backend | Golang |
 | Frontend | Vue.js/ ReactJS (TBD) |
 | Queues | Kafka |
 | Containerization | Docker |
