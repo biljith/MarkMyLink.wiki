@@ -4,4 +4,4 @@
 | Frontend | Vue.js/ Recat.js (TBD) |
 | Queues | Kafka |
 | Containerization | Docker |
-| Container Orchetstration | Kunernetes |
+| Container Orchetstration | Kubernetes |
