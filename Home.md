@@ -1,6 +1,10 @@
 Welcome to the MarkMyLink wiki!
 <br>
-[Geauxinue App](https://markmylink.herokuapp.com/signup) 
+[Geauxinue App](https://markmylink.herokuapp.com/) 
+
+### Presentation
+https://docs.google.com/presentation/d/1j1R2CWpeEPuQ1CGmPkrSnpxCb1L2AHTYZncm1KHGQac/edit?usp=sharing
+
 ## Iteration 1 
 Iteration 1 mostly went in researching MVC pattern in Golang and implementing it.
 
